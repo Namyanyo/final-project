@@ -6,7 +6,7 @@ This project implements and compares RNN-based and Transformer-based Neural Mach
 
 ```
 project/
-├── data/                       # Dataset directory
+├── data/                      # Dataset directory
 │   ├── train.jsonl            # Training data
 │   ├── val.jsonl              # Validation data
 │   ├── test.jsonl             # Test data
@@ -14,13 +14,13 @@ project/
 │       ├── src_vocab.pkl
 │       └── tgt_vocab.pkl
 ├── models/                     # Model implementations
-│   ├── rnn_nmt.py             # RNN-based Seq2Seq models
-│   └── transformer_nmt.py     # Transformer models
+│   ├── rnn_nmt.py              # RNN-based Seq2Seq models
+│   └── transformer_nmt.py      # Transformer models
 ├── utils/                      # Utility modules
-│   └── preprocess.py          # Data preprocessing
+│   └── preprocess.py           # Data preprocessing
 ├── configs/                    # Configuration files
 ├── train.py                    # Training script
-├── inference.py                # Inference script (one-click translation)
+├── infer.py                    # Inference script (one-click translation)
 ├── evaluate.py                 # Evaluation script
 └── README.md                   # This file
 ```
